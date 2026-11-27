@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>PawWise | Pet Insurance Costs, Breed Guides & Honest Advice</title>
+<meta name="description" content="PawWise is an independent pet insurance journal: costs by breed, senior pet cover, claims help and honest advice — free to read in plain language, no login ever."/>
+<link rel="canonical" href="https://khyberinsurance.github.io/pawwise/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="PawWise"/>
+<meta property="og:url" content="https://khyberinsurance.github.io/pawwise/"/>
+<meta property="og:title" content="PawWise | Pet Insurance Costs, Breed Guides & Honest Advice"/>
+<meta property="og:description" content="PawWise is an independent pet insurance journal: costs by breed, senior pet cover, claims help and honest advice — free to read in plain language, no login ever."/>
+<meta property="og:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuA8No34uaKrExMHWFMA1Mg7JRZULP8y_wB5mL1epFHYJCHHlmiUr2NwNZ18tMplWFIIcJW6k7zjGCIfOOhzlptdiPAd9VehxF3eEk11YrGJbAcGgSbWb9ShYWRWzUiGlOtxbHO2nKvKpg8k5Lsh8VRqJFw31GjW182X9EShZ_oK3NDnRqKXUUAGreGBEUr0fHtUIreJYZ4Qb3Nbmg0P0tI2ztPa0yx8H_spwVLBqQ"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://khyberinsurance.github.io/pawwise/#organization",
+      "name": "PawWise",
+      "url": "https://khyberinsurance.github.io/pawwise/",
+      "description": "Independent pet insurance journalism."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://khyberinsurance.github.io/pawwise/#website",
+      "name": "PawWise",
+      "url": "https://khyberinsurance.github.io/pawwise/",
+      "publisher": {
+        "@id": "https://khyberinsurance.github.io/pawwise/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://khyberinsurance.github.io/pawwise/#webpage",
+      "name": "PawWise | Pet Insurance Costs, Breed Guides & Honest Advice",
+      "description": "PawWise is an independent pet insurance journal: costs by breed, senior pet cover, claims help and honest advice \u2014 free to read in plain language, no login ever.",
+      "url": "https://khyberinsurance.github.io/pawwise/",
+      "isPartOf": {
+        "@id": "https://khyberinsurance.github.io/pawwise/#website"
+      },
+      "about": {
+        "@id": "https://khyberinsurance.github.io/pawwise/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FBF7F0',
+        cream: '#FFFDF8',
+        ink: '#0C4A42',
+        inkdeep: '#083330',
+        coral: '#FF6F61',
+        coralsoft: '#FFE9E6',
+        amber: '#F2A93B',
+        ambersoft: '#FDF3DC',
+        sand: '#F1E8D8',
+        stone2: '#6B6257',
+        rule: '#E4DAC8'
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #FBF7F0; }
+  ::selection { background: #FF6F61; color: #fff; }
+  .kicker { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; }
+  .thin-rule { border-top: 1px solid #E4DAC8; }
+  .double-rule { border-top: 3px double #0C4A42; }
+  .dropcap::first-letter {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 900; float: left;
+    font-size: 3.4em; line-height: .82;
+    padding-right: .12em; padding-top: .05em; color: #FF6F61;
+  }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  .card-lift { transition: transform .25s ease, box-shadow .25s ease; }
+  .card-lift:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -12px rgba(12,74,66,.25); }
+  .masthead-shadow { box-shadow: 0 6px 24px -12px rgba(12,74,66,.25); }
+  .tab-active { color: #FF6F61; }
+  .tab-active svg { stroke: #FF6F61; }
+  input[type=range] { accent-color: #FF6F61; }
+  .chip { transition: all .2s ease; }
+  .chip.on { background: #0C4A42; color: #FBF7F0; border-color: #0C4A42; }
+  .num-badge {
+    font-family: 'Fraunces', Georgia, serif; font-weight: 900;
+    font-size: 2.6rem; line-height: 1; color: #F2A93B;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+
+<body class="bg-paper font-sans text-ink antialiased">
+<header id="masthead" class="sticky top-0 z-50 bg-paper/95 backdrop-blur border-b border-rule transition-shadow">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between py-1.5 border-b border-rule/70">
+      <p class="text-[11px] tracking-wide text-stone2"><span id="today-line">Thursday, November 26, 2026</span> &nbsp;·&nbsp; Independent pet insurance journalism</p>
+      <p class="hidden sm:block text-[11px] tracking-wide text-stone2">No login &middot; No signup &mdash; ever</p>
+    </div>
+    <div class="flex items-center justify-between gap-4 py-3">
+      <a href="https://khyberinsurance.github.io/pawwise/" class="flex items-baseline gap-1.5 shrink-0" aria-label="PawWise home">
+        <span class="font-display font-black text-[28px] leading-none tracking-tight text-ink">Paw<span class="text-coral">Wise</span></span>
+        <span class="hidden sm:inline font-display italic text-[13px] text-stone2">The Journal</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6" aria-label="Main navigation">
+        <a href="https://khyberinsurance.github.io/pawwise/" class="text-sm font-medium transition-colors text-ink font-semibold border-b-2 border-coral pb-0.5">Home</a>
+        <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Articles</a>
+        <a href="https://khyberinsurance.github.io/pawwise/#tools" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Tools</a>
+        <a href="https://khyberinsurance.github.io/pawwise/#compare" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Compare</a>
+        <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Breed Guides</a>
+      </nav>
+      <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="md:hidden shrink-0 min-h-[40px] px-4 inline-flex items-center rounded-full bg-ink text-paper text-sm font-semibold">Articles</a>
+      <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="hidden md:inline-flex shrink-0 min-h-[40px] px-4 items-center rounded-full bg-coral text-white text-sm font-bold hover:bg-ink transition-colors">Read the Journal &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<main class="pb-24 md:pb-0">
+  <!-- ============ HERO: featured story ============ -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12">
+    <div class="double-rule pt-4">
+      <p class="kicker text-coral">The PawWise Journal &middot; Featured Story</p>
+    </div>
+    <div class="mt-5 grid gap-8 lg:grid-cols-12">
+      <article class="reveal lg:col-span-7">
+        <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="block group">
+          <div class="overflow-hidden rounded-2xl border border-rule">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8No34uaKrExMHWFMA1Mg7JRZULP8y_wB5mL1epFHYJCHHlmiUr2NwNZ18tMplWFIIcJW6k7zjGCIfOOhzlptdiPAd9VehxF3eEk11YrGJbAcGgSbWb9ShYWRWzUiGlOtxbHO2nKvKpg8k5Lsh8VRqJFw31GjW182X9EShZ_oK3NDnRqKXUUAGreGBEUr0fHtUIreJYZ4Qb3Nbmg0P0tI2ztPa0yx8H_spwVLBqQ" alt="A happy golden Labrador and a ginger tabby cat sitting side by side on a sunlit sofa" class="w-full aspect-[16/9] object-cover group-hover:scale-[1.02] transition-transform duration-500"/>
+          </div>
+          <p class="mt-5 kicker"><span class="text-coral">Featured</span> <span class="text-stone2">&middot; Costs &middot; 25 breeds</span></p>
+          <h1 class="mt-3 font-display font-black text-[34px] leading-[1.08] sm:text-[46px] text-ink group-hover:text-inkdeep">Pet Insurance Cost by Breed in 2026: 25 Breeds Compared</h1>
+          <p class="dropcap mt-4 text-[17px] leading-relaxed text-stone2">A French Bulldog can cost three times as much to insure as a mixed-breed cat, on the same cover, at the same age, in the same city. We priced twenty-five breeds side by side, on identical terms, so you can see exactly where the money goes before you buy.</p>
+          <p class="mt-4 text-xs text-stone2">By the PawWise Editorial Team &middot; November 26, 2026 &middot; 14 min read</p>
+          <p class="mt-4 inline-flex items-center gap-2 text-sm font-bold text-coral">Read the story <span aria-hidden="true">&rarr;</span></p>
+        </a>
+      </article>
+      <div class="lg:col-span-5 flex flex-col gap-6">
+        <p class="kicker text-stone2 hidden lg:block">Also in this issue</p>
+        <article class="reveal card-lift bg-cream rounded-2xl border border-rule p-5 sm:p-6">
+          <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html">
+            <div class="flex items-start justify-between gap-3">
+              <span class="kicker px-2.5 py-1 rounded-full bg-coralsoft text-ink">Senior Pets</span>
+              <span class="num-badge">02</span>
+            </div>
+            <h2 class="mt-3 font-display font-bold text-[24px] leading-snug">How Much Does Pet Insurance Cost for a Senior Dog?</h2>
+            <p class="mt-2 text-[15px] leading-relaxed text-stone2">Premiums climb fast after age seven. What a senior dog really costs, and the moves that soften the bill.</p>
+            <p class="mt-4 text-xs text-stone2">November 26, 2026 &middot; 12 min read</p>
+          </a>
+        </article>
+        <article class="reveal card-lift bg-cream rounded-2xl border border-rule p-5 sm:p-6">
+          <a href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html">
+            <div class="flex items-start justify-between gap-3">
+              <span class="kicker px-2.5 py-1 rounded-full bg-ambersoft text-ink">Costs</span>
+              <span class="num-badge">03</span>
+            </div>
+            <h2 class="mt-3 font-display font-bold text-[24px] leading-snug">Is Pet Insurance Worth It? The Math for 5 Common Vet Bills</h2>
+            <p class="mt-2 text-[15px] leading-relaxed text-stone2">Five common vet bills, run through the maths. When cover pays for itself, and when it doesn't.</p>
+            <p class="mt-4 text-xs text-stone2">November 26, 2026 &middot; 21 min read</p>
+          </a>
+        </article>
+        <div class="reveal rounded-2xl bg-ink text-paper p-5 sm:p-6">
+          <p class="kicker text-amber">Why trust PawWise?</p>
+          <p class="mt-2 text-[15px] leading-relaxed text-paper/85">We read the policy documents so you don't have to. Every guide shows its workings, labels every price as an example, and says plainly when cover isn't worth it.</p>
+          <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="mt-3 inline-block text-sm font-bold text-coral hover:text-amber transition-colors">Browse all articles &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ESTIMATOR TOOL ============ -->
+  <section id="tools" class="max-w-6xl mx-auto px-4 sm:px-6 mt-14 sm:mt-20 scroll-mt-24">
+    <div class="reveal rounded-3xl bg-cream border border-rule shadow-[0_18px_40px_-20px_rgba(12,74,66,0.35)] overflow-hidden">
+      <div class="grid lg:grid-cols-2">
+        <div class="p-6 sm:p-9">
+          <p class="kicker text-coral">Interactive Tool &middot; No email needed</p>
+          <h2 class="mt-3 font-display font-black text-[28px] sm:text-[34px] leading-tight">What will cover cost for <em class="text-coral not-italic font-display italic">your</em> pet?</h2>
+          <p class="mt-3 text-[15px] leading-relaxed text-stone2">Pick a pet, an age and an area. The estimator shows an example monthly range built from the breed costs in our guides, so you can sanity-check any quote you receive.</p>
+          <div class="mt-6 space-y-5">
+            <div>
+              <label class="text-sm font-semibold">1. Dog or cat?</label>
+              <div class="mt-2 grid grid-cols-2 gap-2 bg-sand/60 p-1 rounded-xl" role="group" aria-label="Pet type">
+                <button type="button" data-pet="dog" aria-pressed="true" class="pw-pet-btn min-h-[48px] rounded-lg bg-ink text-paper font-semibold text-sm transition-colors">Dog</button>
+                <button type="button" data-pet="cat" aria-pressed="false" class="pw-pet-btn min-h-[48px] rounded-lg text-stone2 font-semibold text-sm transition-colors">Cat</button>
+              </div>
+            </div>
+            <div>
+              <label for="pw-size" class="text-sm font-semibold">2. Breed size <span class="font-normal text-stone2">(dogs)</span></label>
+              <select id="pw-size" class="mt-2 w-full min-h-[48px] bg-cream border border-rule rounded-xl px-4 text-[15px] focus:outline-none focus:border-coral">
+                <option value="small">Toy / small, up to 10 kg</option>
+                <option value="medium" selected>Medium, 10–25 kg</option>
+                <option value="large">Large, 25–40 kg</option>
+                <option value="giant">Giant, over 40 kg</option>
+              </select>
+            </div>
+            <div>
+              <label for="pw-age" class="text-sm font-semibold">3. Pet's age</label>
+              <select id="pw-age" class="mt-2 w-full min-h-[48px] bg-cream border border-rule rounded-xl px-4 text-[15px] focus:outline-none focus:border-coral">
+                <option value="under1">Under 1 year</option>
+                <option value="1-3" selected>1 – 3 years</option>
+                <option value="4-6">4 – 6 years</option>
+                <option value="7-9">7 – 9 years</option>
+                <option value="10plus">10+ years (senior)</option>
+              </select>
+            </div>
+            <div>
+              <label for="pw-region" class="text-sm font-semibold">4. Where you live</label>
+              <select id="pw-region" class="mt-2 w-full min-h-[48px] bg-cream border border-rule rounded-xl px-4 text-[15px] focus:outline-none focus:border-coral">
+                <option value="low">Lower-cost area</option>
+                <option value="avg" selected>Average-cost area</option>
+                <option value="high">Higher-cost area</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="bg-ink text-paper p-6 sm:p-9 flex flex-col justify-center">
+          <p class="kicker text-amber">Your example range</p>
+          <p id="pw-result" class="mt-3 font-display font-black text-[40px] sm:text-[52px] leading-none" aria-live="polite">$38–$54 / month</p>
+          <p id="pw-result-note" class="mt-4 text-sm leading-relaxed text-paper/75">Example range for a dog (medium, 1 – 3 years, average-cost area). November 2026 examples, not a live quote.</p>
+          <div class="thin-rule mt-6 pt-5 border-paper/20">
+            <p class="text-sm leading-relaxed text-paper/85"><strong class="text-paper">What moves the number:</strong> breed size and age matter most. Senior pets often cost double a young adult's premium. Our senior guides show why, and what still makes sense.</p>
+            <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html" class="mt-3 inline-block text-sm font-bold text-amber hover:text-coral transition-colors">Read the senior dog guide &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LATEST FROM THE JOURNAL ============ -->
+  <section id="articles" class="max-w-6xl mx-auto px-4 sm:px-6 mt-14 sm:mt-20 scroll-mt-24">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+      <div>
+        <p class="kicker text-coral">01 &middot; The Journal</p>
+        <h2 class="mt-2 font-display font-black text-[30px] sm:text-[38px] leading-tight">Latest from the Journal</h2>
+        <p class="mt-2 text-[15px] text-stone2">In-depth guides, written to be read properly. <span id="journal-count">10 stories</span>.</p>
+      </div>
+      <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="text-sm font-bold text-ink hover:text-coral transition-colors shrink-0">View all articles &rarr;</a>
+    </div>
+    <div class="mt-6 flex flex-wrap gap-2" role="group" aria-label="Filter articles by category">
+      <button type="button" data-filter="All" class="chip on min-h-[36px] px-4 rounded-full border border-rule bg-cream text-sm font-semibold">All</button>
+      <button type="button" data-filter="Costs" class="chip min-h-[36px] px-4 rounded-full border border-rule bg-cream text-sm font-semibold">Costs</button>
+      <button type="button" data-filter="Senior Pets" class="chip min-h-[36px] px-4 rounded-full border border-rule bg-cream text-sm font-semibold">Senior Pets</button>
+      <button type="button" data-filter="Claims" class="chip min-h-[36px] px-4 rounded-full border border-rule bg-cream text-sm font-semibold">Claims</button>
+      <button type="button" data-filter="Coverage" class="chip min-h-[36px] px-4 rounded-full border border-rule bg-cream text-sm font-semibold">Coverage</button>
+      <button type="button" data-filter="Breeds" class="chip min-h-[36px] px-4 rounded-full border border-rule bg-cream text-sm font-semibold">Breeds</button>
+    </div>
+    <div id="journal-grid" class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Costs">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-ambersoft text-ink">Costs</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">Pet Insurance Cost by Breed in 2026: 25 Breeds Compared</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Twenty-five breeds priced on the same cover. The gap between cheapest and priciest is wider than you'd think.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 14 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Senior Pets">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-coralsoft text-ink">Senior Pets</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">How Much Does Pet Insurance Cost for a Senior Dog?</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Premiums climb fast after age seven. What a senior dog really costs, and the moves that soften the bill.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 12 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Costs">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/why-pet-insurance-premium-tripled.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-ambersoft text-ink">Costs</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">Why Did My Pet Insurance Premium Triple?</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Renewal shock is real. The four reasons premiums jump at renewal, and how to push back.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 17 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Coverage">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-pre-existing-conditions.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-sand text-ink">Coverage</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">Pre-Existing Conditions: What's Covered and What's Not</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">The clause that decides most claims. What counts as pre-existing, and what can still be covered.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 17 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Costs">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-ambersoft text-ink">Costs</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">Is Pet Insurance Worth It? The Math for 5 Common Vet Bills</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Five common vet bills, run through the maths. When cover pays for itself, and when it doesn't.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 21 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Breeds">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/lifetime-cost-maine-coon.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-ink/10 text-ink">Breeds</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">The Lifetime Cost of a Maine Coon</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Food, vet care, insurance: the true lifetime bill for a Maine Coon.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 16 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Claims">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-claim-denied.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-ink text-paper">Claims</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">What to Do When Your Pet Insurance Claim Is Denied</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Denied doesn't mean done. The appeal that gets claims paid, with a letter you can copy.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 16 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Coverage">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/what-pet-insurance-does-not-cover.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-sand text-ink">Coverage</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">What Does Pet Insurance Not Cover? The Exclusions List</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">The exclusions list every owner should read before they buy a policy.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 16 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Claims">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/how-to-file-pet-insurance-claim.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-ink text-paper">Claims</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">How to File a Pet Insurance Claim</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">A step-by-step filing guide, with a checklist that keeps nothing from slipping through.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 14 min read</p>
+  </a>
+</article>
+
+<article class="reveal card-lift bg-cream rounded-2xl border border-rule overflow-hidden flex flex-col" data-category="Senior Pets">
+  <a href="https://khyberinsurance.github.io/pawwise/blog/best-pet-insurance-senior-cats.html" class="flex flex-col flex-1 p-5 sm:p-6">
+    <div class="flex items-center justify-between gap-3">
+      <span class="kicker px-2.5 py-1 rounded-full bg-coralsoft text-ink">Senior Pets</span>
+      
+    </div>
+    <h3 class="mt-4 font-display font-bold text-[21px] leading-snug text-ink">Best Pet Insurance for Senior Cats</h3>
+    <p class="mt-2 text-[15px] leading-relaxed text-stone2 flex-1">Cover after age ten: what still works for older cats, and what it costs.</p>
+    <p class="mt-4 pt-4 border-t border-rule text-xs text-stone2">November 26, 2026 &middot; 13 min read</p>
+  </a>
+</article>
+    </div>
+  </section>
+
+  <!-- ============ BY THE NUMBERS ============ -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 mt-14 sm:mt-20">
+    <div class="reveal rounded-3xl bg-ambersoft border border-rule px-6 py-8 sm:px-10">
+      <p class="kicker text-ink">By the numbers</p>
+      <div class="mt-5 grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div><p class="font-display font-black text-[34px] leading-none text-ink">25</p><p class="mt-1.5 text-sm text-stone2">breeds priced side by side in our 2026 cost guide</p></div>
+        <div><p class="font-display font-black text-[34px] leading-none text-ink">10</p><p class="mt-1.5 text-sm text-stone2">in-depth guides in the Journal, and counting</p></div>
+        <div><p class="font-display font-black text-[34px] leading-none text-ink">7.6M</p><p class="mt-1.5 text-sm text-stone2">insured pets in North America, reported for 2026</p></div>
+        <div><p class="font-display font-black text-[34px] leading-none text-ink">$13.2B</p><p class="mt-1.5 text-sm text-stone2">reported US pet insurance market size, 2026</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEST BY NEED ============ -->
+  <section id="compare" class="max-w-6xl mx-auto px-4 sm:px-6 mt-14 sm:mt-20 scroll-mt-24">
+    <p class="kicker text-coral">02 &middot; Best by need</p>
+    <h2 class="mt-2 font-display font-black text-[30px] sm:text-[38px] leading-tight">The right cover, for the pet in front of you</h2>
+    <p class="mt-2 text-[15px] text-stone2 max-w-2xl">No single plan suits every pet. Start with the need, then read the guide that matches it.</p>
+    <div class="mt-7 grid gap-5 md:grid-cols-3">
+      <article class="reveal card-lift bg-cream rounded-2xl border border-rule p-6 flex flex-col">
+        <span class="kicker px-2.5 py-1 rounded-full bg-ambersoft text-ink self-start">Puppies &amp; kittens</span>
+        <h3 class="mt-4 font-display font-bold text-[22px] leading-snug">Best for the early years</h3>
+        <ul class="mt-3 space-y-2 text-[15px] leading-relaxed text-stone2 list-none">
+          <li>&mdash; Enrol young, before anything becomes &ldquo;pre-existing&rdquo;</li>
+          <li>&mdash; Look for accident + illness cover with a low deductible</li>
+          <li>&mdash; Wellness add-ons rarely pay for themselves</li>
+        </ul>
+        <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="mt-5 pt-4 border-t border-rule text-sm font-bold text-coral">See costs by breed &rarr;</a>
+      </article>
+      <article class="reveal card-lift bg-cream rounded-2xl border border-rule p-6 flex flex-col">
+        <span class="kicker px-2.5 py-1 rounded-full bg-coralsoft text-ink self-start">Senior dogs</span>
+        <h3 class="mt-4 font-display font-bold text-[22px] leading-snug">Best for older dogs</h3>
+        <ul class="mt-3 space-y-2 text-[15px] leading-relaxed text-stone2 list-none">
+          <li>&mdash; No upper age limit on enrolment matters most</li>
+          <li>&mdash; Check arthritis and mobility therapy cover</li>
+          <li>&mdash; Expect higher premiums. Compare the deductible trade-off</li>
+        </ul>
+        <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html" class="mt-5 pt-4 border-t border-rule text-sm font-bold text-coral">Read the senior dog guide &rarr;</a>
+      </article>
+      <article class="reveal card-lift bg-cream rounded-2xl border border-rule p-6 flex flex-col">
+        <span class="kicker px-2.5 py-1 rounded-full bg-sand text-ink self-start">Cats, all ages</span>
+        <h3 class="mt-4 font-display font-bold text-[22px] leading-snug">Best for cats</h3>
+        <ul class="mt-3 space-y-2 text-[15px] leading-relaxed text-stone2 list-none">
+          <li>&mdash; Indoor cats still need accident cover, for falls and swallowed objects</li>
+          <li>&mdash; Dental and kidney cover matter most for older cats</li>
+          <li>&mdash; Cat premiums run lower than dogs of the same age</li>
+        </ul>
+        <a href="https://khyberinsurance.github.io/pawwise/blog/best-pet-insurance-senior-cats.html" class="mt-5 pt-4 border-t border-rule text-sm font-bold text-coral">Read the senior cats guide &rarr;</a>
+      </article>
+    </div>
+    <p class="mt-5 text-xs leading-relaxed text-stone2">PawWise may earn a commission from links on this page, at no extra cost to you. Prices shown anywhere on this site are examples from November 2026, not live quotes.</p>
+  </section>
+
+  <!-- ============ TOOLS STRIP ============ -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 mt-14 sm:mt-20">
+    <p class="kicker text-coral">03 &middot; Tools</p>
+    <h2 class="mt-2 font-display font-black text-[30px] sm:text-[38px] leading-tight">Small tools, inside the guides</h2>
+    <p class="mt-2 text-[15px] text-stone2 max-w-2xl">Every calculator below lives inside its article, free to use, no email, no signup.</p>
+    <div class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="reveal card-lift bg-cream rounded-2xl border border-rule p-5 block">
+        <p class="font-display font-black text-[26px] text-coral">01</p>
+        <h3 class="mt-2 font-display font-bold text-[18px] leading-snug">Breed premium estimator</h3>
+        <p class="mt-1.5 text-sm leading-relaxed text-stone2">Size and age in, an example monthly range out.</p>
+      </a>
+      <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html" class="reveal card-lift bg-cream rounded-2xl border border-rule p-5 block">
+        <p class="font-display font-black text-[26px] text-coral">02</p>
+        <h3 class="mt-2 font-display font-bold text-[18px] leading-snug">Senior-dog cost estimator</h3>
+        <p class="mt-1.5 text-sm leading-relaxed text-stone2">Slide your dog's age and see how premiums move.</p>
+      </a>
+      <a href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html" class="reveal card-lift bg-cream rounded-2xl border border-rule p-5 block">
+        <p class="font-display font-black text-[26px] text-coral">03</p>
+        <h3 class="mt-2 font-display font-bold text-[18px] leading-snug">Break-even calculator</h3>
+        <p class="mt-1.5 text-sm leading-relaxed text-stone2">Five vet bills vs your premium: does cover pay?</p>
+      </a>
+      <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-claim-denied.html" class="reveal card-lift bg-cream rounded-2xl border border-rule p-5 block">
+        <p class="font-display font-black text-[26px] text-coral">04</p>
+        <h3 class="mt-2 font-display font-bold text-[18px] leading-snug">Claim appeal generator</h3>
+        <p class="mt-1.5 text-sm leading-relaxed text-stone2">A ready-to-send appeal letter for a denied claim.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-cream/97 backdrop-blur border-t border-rule" aria-label="Mobile navigation">
+  <div class="grid grid-cols-4">
+    <a href="https://khyberinsurance.github.io/pawwise/" class="tab-active flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+      Home</a>
+    <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16M8 5v14"/></svg>
+      Articles</a>
+    <a href="https://khyberinsurance.github.io/pawwise/#tools" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>
+      Tools</a>
+    <a href="https://khyberinsurance.github.io/pawwise/#compare" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7l7-4 7 4"/><path d="M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0zM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0z"/></svg>
+      Compare</a>
+  </div>
+</nav>
+
+<footer class="bg-ink text-paper mt-16 pb-24 md:pb-0">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid gap-10 md:grid-cols-3">
+      <div>
+        <p class="font-display font-black text-2xl">Paw<span class="text-coral">Wise</span> <span class="font-display italic font-semibold text-sm text-paper/70">The Journal</span></p>
+        <p class="mt-3 text-sm leading-relaxed text-paper/75">An independent pet insurance journal. We research real costs, read the fine print, and explain what cover is actually worth, in plain language, with the numbers shown.</p>
+        <p class="mt-4 text-xs tracking-wide text-paper/60">No login, no signup — ever.</p>
+      </div>
+      <div>
+        <p class="kicker text-amber">Sections</p>
+        <ul class="mt-4 space-y-2.5">
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog.html" class="text-sm text-paper/80 hover:text-coral transition-colors">All Articles</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="text-sm text-paper/80 hover:text-coral transition-colors">Costs by Breed</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog/best-pet-insurance-senior-cats.html" class="text-sm text-paper/80 hover:text-coral transition-colors">Senior Pets</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog/how-to-file-pet-insurance-claim.html" class="text-sm text-paper/80 hover:text-coral transition-colors">Claims &amp; Coverage</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/#tools" class="text-sm text-paper/80 hover:text-coral transition-colors">Calculators &amp; Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="kicker text-amber">Most read</p>
+        <ul class="mt-4 space-y-2.5"><li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="text-sm text-stone2 hover:text-coral transition-colors">Pet Insurance Cost by Breed in 2026: 25 Breeds Compared</a></li><li><a href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html" class="text-sm text-stone2 hover:text-coral transition-colors">Is Pet Insurance Worth It? The Math for 5 Common Vet Bills</a></li><li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html" class="text-sm text-stone2 hover:text-coral transition-colors">How Much Does Pet Insurance Cost for a Senior Dog?</a></li><li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-claim-denied.html" class="text-sm text-stone2 hover:text-coral transition-colors">What to Do When Your Pet Insurance Claim Is Denied</a></li></ul>
+      </div>
+    </div>
+    <div class="thin-rule mt-10 pt-6 border-paper/20">
+      <p class="text-xs leading-relaxed text-paper/60">Affiliate disclosure: PawWise may earn a commission when you buy through links on this site, at no extra cost to you. It never affects what we recommend. Prices shown are examples from November 2026, not live quotes. Always check the insurer's current price before enrolling.</p>
+      <p class="mt-3 text-xs text-paper/60">&copy; 2026 PawWise. All rights reserved. &middot; Independent pet insurance journalism.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // PawWise premium estimator — example ranges only, November 2026.
+  // Base monthly examples (1-3 yrs, average-cost area, 80% reimbursement, $500 deductible).
+  var PW_BASE = {
+    'cat': [18, 26],
+    'dog-small': [28, 40],
+    'dog-medium': [38, 54],
+    'dog-large': [48, 68],
+    'dog-giant': [58, 82]
+  };
+  var PW_AGE = { 'under1': 0.85, '1-3': 1.0, '4-6': 1.15, '7-9': 1.5, '10plus': 2.1 };
+  var PW_REGION = { 'low': 0.9, 'avg': 1.0, 'high': 1.25 };
+
+  function estimatePremium(pet, size, age, region) {
+    var key = pet === 'cat' ? 'cat' : 'dog-' + size;
+    var base = PW_BASE[key] || PW_BASE['dog-medium'];
+    var am = PW_AGE[age] || 1.0;
+    var rm = PW_REGION[region] || 1.0;
+    return {
+      low: Math.round(base[0] * am * rm),
+      high: Math.round(base[1] * am * rm)
+    };
+  }
+
+  (function () {
+    var petBtns = document.querySelectorAll('.pw-pet-btn');
+    var sizeSel = document.getElementById('pw-size');
+    var ageSel = document.getElementById('pw-age');
+    var regionSel = document.getElementById('pw-region');
+    var out = document.getElementById('pw-result');
+    var note = document.getElementById('pw-result-note');
+    var pet = 'dog';
+
+    function update() {
+      var r = estimatePremium(pet, sizeSel.value, ageSel.value, regionSel.value);
+      out.textContent = '$' + r.low + '–$' + r.high + ' / month';
+      var petWord = pet === 'cat' ? 'cat' : 'dog';
+      note.textContent = 'Example range for a ' + petWord + ' (' + sizeSel.options[sizeSel.selectedIndex].text.toLowerCase() +
+        ', ' + ageSel.options[ageSel.selectedIndex].text.toLowerCase() + ', ' +
+        regionSel.options[regionSel.selectedIndex].text.toLowerCase() + ' area). November 2026 examples — not a live quote.';
+    }
+
+    petBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        pet = btn.dataset.pet;
+        petBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('bg-ink', on);
+          b.classList.toggle('text-paper', on);
+          b.classList.toggle('text-stone2', !on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        sizeSel.disabled = (pet === 'cat');
+        sizeSel.classList.toggle('opacity-40', pet === 'cat');
+        update();
+      });
+    });
+    [sizeSel, ageSel, regionSel].forEach(function (el) { el.addEventListener('change', update); });
+    update();
+  })();
+</script>
+
+<script>
+  // Article category filter
+  (function () {
+    var chips = document.querySelectorAll('.chip[data-filter]');
+    var cards = document.querySelectorAll('#journal-grid [data-category]');
+    var count = document.getElementById('journal-count');
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) { c.classList.remove('on'); });
+        chip.classList.add('on');
+        var f = chip.dataset.filter;
+        var shown = 0;
+        cards.forEach(function (card) {
+          var show = (f === 'All' || card.dataset.category === f);
+          card.style.display = show ? '' : 'none';
+          if (show) shown++;
+        });
+        count.textContent = shown + (shown === 1 ? ' story' : ' stories');
+      });
+    });
+  })();
+</script>
+
+<script>
+  // Sticky masthead shadow + today's date line
+  (function () {
+    var head = document.getElementById('masthead');
+    function onScroll() { head.classList.toggle('masthead-shadow', window.scrollY > 8); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    var el = document.getElementById('today-line');
+    if (el) {
+      try {
+        el.textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+      } catch (e) {}
+    }
+    // Fade-in on scroll
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (n) { io.observe(n); });
+  })();
+</script>
+</body>
+</html>
