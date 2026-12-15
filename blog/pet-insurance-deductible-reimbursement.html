@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Pet Insurance Deductibles and Reimbursement Rates: How Your Payout Is Calculated</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230C4A42%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2245%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2236%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%20text-anchor%3D%22middle%22%3EP%3C%2Ftext%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2214%22%20r%3D%226%22%20fill%3D%22%23FF7A66%22%2F%3E%3C%2Fsvg%3E"/>
+<meta name="description" content="How pet insurance deductibles and reimbursement rates set your payout, with December 2026 worked examples, annual vs per-condition deductibles, and a calculator."/>
+<link rel="canonical" href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-deductible-reimbursement.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="PawWise"/>
+<meta property="og:url" content="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-deductible-reimbursement.html"/>
+<meta property="og:title" content="Pet Insurance Deductibles and Reimbursement Rates: How Your Payout Is Calculated"/>
+<meta property="og:description" content="How pet insurance deductibles and reimbursement rates set your payout, with December 2026 worked examples, annual vs per-condition deductibles, and a calculator."/>
+<meta property="og:image" content="https://khyberinsurance.github.io/pawwise/images/pet-insurance-deductible-reimbursement-featured.jpg"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Pet Insurance Deductibles and Reimbursement Rates: How Your Payout Is Calculated",
+  "description": "How pet insurance deductibles and reimbursement rates set your payout, with December 2026 worked examples, annual vs per-condition deductibles, and a calculator.",
+  "author": {
+    "@type": "Organization",
+    "name": "PawWise"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PawWise"
+  },
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "mainEntityOfPage": "https://khyberinsurance.github.io/pawwise/blog/pet-insurance-deductible-reimbursement.html",
+  "image": "https://khyberinsurance.github.io/pawwise/images/pet-insurance-deductible-reimbursement-featured.jpg"
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        paper: '#FBF7F0',
+        cream: '#FFFDF8',
+        ink: '#0C4A42',
+        inkdeep: '#083330',
+        coral: '#FF6F61',
+        coralsoft: '#FFE9E6',
+        amber: '#F2A93B',
+        ambersoft: '#FDF3DC',
+        sand: '#F1E8D8',
+        stone2: '#6B6257',
+        rule: '#E4DAC8',
+        "primary-container": "#0f766e",
+        "on-secondary-container": "#5c2400",
+        "surface-container-high": "#dee8ff",
+        "inverse-surface": "#263143",
+        "on-tertiary-fixed-variant": "#414845",
+        "primary-fixed": "#9cf2e8",
+        "secondary-fixed": "#ffdbca",
+        "on-primary-fixed": "#00201d",
+        "surface-dim": "#cfdaf2",
+        "secondary-fixed-dim": "#ffb690",
+        "background": "#f9f9ff",
+        "on-tertiary-container": "#e5ece7",
+        "surface-container": "#e7eeff",
+        "on-secondary-fixed-variant": "#783200",
+        "primary": "#005c55",
+        "on-primary-fixed-variant": "#00504a",
+        "surface-container-low": "#f0f3ff",
+        "secondary": "#9d4300",
+        "tertiary-fixed-dim": "#c1c8c3",
+        "inverse-primary": "#80d5cb",
+        "inverse-on-surface": "#ecf1ff",
+        "on-surface-variant": "#3e4947",
+        "surface": "#f9f9ff",
+        "on-primary-container": "#a3faef",
+        "on-secondary-fixed": "#341100",
+        "surface-container-lowest": "#ffffff",
+        "on-background": "#111c2d",
+        "on-primary": "#ffffff",
+        "outline-variant": "#bdc9c6",
+        "surface-variant": "#d8e3fb",
+        "error": "#ba1a1a",
+        "primary-fixed-dim": "#80d5cb",
+        "on-tertiary-fixed": "#161d1a",
+        "on-tertiary": "#ffffff",
+        "on-error-container": "#93000a",
+        "on-secondary": "#ffffff",
+        "on-error": "#ffffff",
+        "error-container": "#ffdad6",
+        "tertiary": "#4c534f",
+        "surface-container-highest": "#d8e3fb",
+        "secondary-container": "#fd761a",
+        "surface-tint": "#006a63",
+        "surface-bright": "#f9f9ff",
+        "outline": "#6e7977",
+        "tertiary-container": "#646b67",
+        "on-surface": "#111c2d",
+        "tertiary-fixed": "#dde4df"
+      },
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        "label-sm": ["Plus Jakarta Sans"],
+        "headline-lg": ["Plus Jakarta Sans"],
+        "headline-sm": ["Plus Jakarta Sans"],
+        "headline-md": ["Plus Jakarta Sans"],
+        "label-lg": ["Plus Jakarta Sans"],
+        "display-lg": ["Plus Jakarta Sans"],
+        "headline-lg-mobile": ["Plus Jakarta Sans"],
+        "display-lg-mobile": ["Plus Jakarta Sans"],
+        "body-md": ["Inter"],
+        "body-lg": ["Inter"],
+        "title-md": ["Plus Jakarta Sans"],
+        "title-lg": ["Plus Jakarta Sans"]
+      }
+    }
+  },
+      spacing: {"space-xl":"2.5rem","margin":"1.5rem","space-sm":"0.5rem","space-xs":"0.25rem","gutter":"1.5rem","space-md":"1rem","space-lg":"1.5rem"},
+      fontSize: {"label-sm":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"headline-lg":["36px",{lineHeight:"44px",letterSpacing:"-0.015em",fontWeight:"700"}],"headline-sm":["20px",{lineHeight:"28px",fontWeight:"600"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"display-lg":["48px",{lineHeight:"56px",letterSpacing:"-0.02em",fontWeight:"700"}],"headline-lg-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.015em",fontWeight:"700"}],"display-lg-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-md":["16px",{lineHeight:"24px",fontWeight:"400"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"title-md":["16px",{lineHeight:"24px",fontWeight:"600"}],"title-lg":["18px",{lineHeight:"26px",fontWeight:"600"}]},
+      borderRadius: {"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #FBF7F0; }
+  ::selection { background: #FF6F61; color: #fff; }
+  .kicker { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; }
+  .thin-rule { border-top: 1px solid #E4DAC8; }
+  .double-rule { border-top: 3px double #0C4A42; }
+  .dropcap::first-letter {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 900; float: left;
+    font-size: 3.4em; line-height: .82;
+    padding-right: .12em; padding-top: .05em; color: #FF6F61;
+  }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  .card-lift { transition: transform .25s ease, box-shadow .25s ease; }
+  .card-lift:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -12px rgba(12,74,66,.25); }
+  .masthead-shadow { box-shadow: 0 6px 24px -12px rgba(12,74,66,.25); }
+  .tab-active { color: #FF6F61; }
+  .tab-active svg { stroke: #FF6F61; }
+  input[type=range] { accent-color: #FF6F61; }
+  .chip { transition: all .2s ease; }
+  .chip.on { background: #0C4A42; color: #FBF7F0; border-color: #0C4A42; }
+  .num-badge {
+    font-family: 'Fraunces', Georgia, serif; font-weight: 900;
+    font-size: 2.6rem; line-height: 1; color: #F2A93B;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+</head>
+
+<body class="bg-paper font-sans text-ink antialiased">
+<header id="masthead" class="sticky top-0 z-50 bg-paper/95 backdrop-blur border-b border-rule transition-shadow">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex items-center justify-between py-1.5 border-b border-rule/70">
+      <p class="text-[11px] tracking-wide text-stone2"><span id="today-line">Thursday, November 26, 2026</span> &nbsp;·&nbsp; Independent pet insurance journalism</p>
+      <p class="hidden sm:block text-[11px] tracking-wide text-stone2">No login &middot; No signup &mdash; ever</p>
+    </div>
+    <div class="flex items-center justify-between gap-4 py-3">
+      <a href="https://khyberinsurance.github.io/pawwise/" class="flex items-baseline gap-1.5 shrink-0" aria-label="PawWise home">
+        <span class="font-display font-black text-[28px] leading-none tracking-tight text-ink">PawWise</span>
+        <span class="hidden sm:inline font-display italic text-[13px] text-stone2">The Journal</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6" aria-label="Main navigation">
+        <a href="https://khyberinsurance.github.io/pawwise/" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Home</a>
+        <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="text-sm font-medium transition-colors text-ink font-semibold border-b-2 border-coral pb-0.5">Articles</a>
+        <a href="https://khyberinsurance.github.io/pawwise/#tools" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Tools</a>
+        <a href="https://khyberinsurance.github.io/pawwise/#compare" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Compare</a>
+        <a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="text-sm font-medium transition-colors text-stone2 hover:text-ink">Breed Guides</a>
+      </nav>
+      <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="md:hidden shrink-0 min-h-[40px] px-4 inline-flex items-center rounded-full bg-ink text-paper text-sm font-semibold">Articles</a>
+      <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="hidden md:inline-flex shrink-0 min-h-[40px] px-4 items-center rounded-full bg-coral text-white text-sm font-bold hover:bg-ink transition-colors">Read the Journal &rarr;</a>
+    </div>
+  </div>
+</header>
+
+<main class="pb-24 md:pb-0">
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12">
+    <p class="kicker text-coral">Claims &amp; Coverage</p>
+    <h1 class="mt-3 font-display font-black text-[32px] leading-[1.12] sm:text-[44px] text-ink">Pet Insurance Deductibles and Reimbursement Rates: How Your Payout Is Calculated</h1>
+    <p class="mt-4 text-sm text-stone2">By the PawWise Editorial Team &middot; December 15, 2026 &middot; 13 min read</p>
+    <div class="double-rule mt-6"></div>
+    <div class="mt-8 text-[17px] leading-[1.85] text-ink/90 space-y-5">
+      <p class="dropcap">On most US pet insurance plans, the insurer pays the covered bill minus any deductible you still owe, multiplied by your reimbursement rate, and capped at your annual limit. A $1,000 covered bill with a $250 deductible still to pay and an 80% rate comes back as $600. You cover the other $400. That one line of arithmetic explains most of the gap between the bill at the vet counter and the deposit that lands in your account later.</p>
+<figure><img src="https://khyberinsurance.github.io/pawwise/images/pet-insurance-deductible-reimbursement-featured.jpg" alt="A dog at a veterinary clinic reception desk beside a calculator and an itemised vet bill" class="w-full rounded-2xl"/><figcaption class="text-sm text-stone2 mt-2">The deductible comes off first on many plans, then the percentage applies to what is left. Photo: PawWise.</figcaption></figure>
+<p>Two settings you pick at enrolment do most of the work. The deductible is what you pay before the percentage starts. The reimbursement rate is the share of the remaining covered cost the insurer returns. A third setting, the annual limit, caps the total paid in a policy year. Owners often compare premiums and skim past these numbers, then feel short changed when a claim pays less than the headline percentage suggested. Our <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html">guide to whether pet insurance is worth it</a> runs the same math against five common vet bills.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">The payout formula, step by step</h2>
+<p>Start with the covered part of the bill. That word covered matters, because the formula only runs on costs your policy accepts. Anything the policy excludes never enters the calculation at all, which is why our rundown of <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/blog/what-pet-insurance-does-not-cover.html">what pet insurance does not cover</a> is worth reading alongside this one. Once the covered amount is settled, subtract whatever deductible remains for the year or the condition. Multiply the result by your reimbursement rate. If that figure is larger than the annual limit you have left, the limit wins and the payout stops there.</p>
+<p>Written out, it looks like this: payout equals (covered bill minus deductible remaining) times reimbursement rate, up to the annual limit. Suppose the covered bill is $3,000, your deductible is $250 and none of it has been used yet, and your rate is 80%. The insurer takes $250 off, leaving $2,750, then pays 80% of that, which is $2,200. Your share is $800, made up of the $250 deductible plus 20% of the rest. People who expect 80% of $3,000, or $2,400, are $200 short in their head before the claim is even filed.</p>
+<p>The order of those two steps can change the answer, and we come back to that below. Some insurers apply the percentage first and subtract the deductible afterwards. Lemonade describes that order in its co-insurance guide. On a $1,000 bill with a $250 deductible at 80%, deductible first pays $600 and percentage first pays $550. The $50 difference is small on one claim. Across several claims in a year it adds up, and it is one of the details worth confirming in the policy wording before you buy.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">What deductible and rate combinations are actually on offer</h2>
+<p>The menu is narrower than the marketing suggests. Spot's published options in November 2026 listed annual deductibles of $100, $250, $500, $750 and $1,000, paired with reimbursement rates of 70%, 80% and 90%. Healthy Paws describes paying 50% to 90% after the deductible, with the deductible resetting on the enrolment anniversary. Those two examples cover the range most shoppers will see, although each insurer sets its own menu and the choices in your state may differ.</p>
+<div class="overflow-x-auto my-6"><table class="w-full text-sm border border-rule rounded-xl overflow-hidden">
+<thead><tr class="bg-sand text-left"><th class="p-3 font-semibold">Setting</th><th class="p-3 font-semibold">Published example, December 2026</th><th class="p-3 font-semibold">What it changes</th></tr></thead>
+<tbody>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">Annual deductible</td><td class="p-3">$100, $250, $500, $750 or $1,000 (Spot, November 2026)</td><td class="p-3">How much you pay each policy year before the percentage starts</td></tr>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">Reimbursement rate</td><td class="p-3">70%, 80% or 90% (Spot); 50% to 90% (Healthy Paws)</td><td class="p-3">The share of the remaining covered bill the insurer returns</td></tr>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">Deductible reset</td><td class="p-3">On the enrolment anniversary (Healthy Paws example)</td><td class="p-3">The date your deductible starts over, which may differ from January 1</td></tr>
+</tbody></table></div>
+<p>A higher deductible usually lowers the premium, and a higher rate usually raises it. Which trade suits you depends on the bill size you end up facing. A low deductible helps most on small claims. A high rate helps most on large ones, since the percentage applies to a bigger remainder. The December 2026 examples below show where each setting earns its keep.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Worked examples: the same bill at three settings</h2>
+<p>Take three combinations from the menu above and run four bill sizes through each one, with the deductible taken off first and no annual limit in the way. These are arithmetic examples dated December 2026, built from the published deductible and rate options already mentioned. Your own policy may apply the percentage first or carry a limit that changes the last column.</p>
+<div class="overflow-x-auto my-6"><table class="w-full text-sm border border-rule rounded-xl overflow-hidden">
+<thead><tr class="bg-sand text-left"><th class="p-3 font-semibold">Covered bill</th><th class="p-3 font-semibold">$100 deductible, 70%</th><th class="p-3 font-semibold">$250 deductible, 80%</th><th class="p-3 font-semibold">$500 deductible, 90%</th></tr></thead>
+<tbody>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">$500</td><td class="p-3">Insurer pays $280, you pay $220</td><td class="p-3">Insurer pays $200, you pay $300</td><td class="p-3">Insurer pays $0, you pay $500</td></tr>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">$1,000</td><td class="p-3">Insurer pays $630, you pay $370</td><td class="p-3">Insurer pays $600, you pay $400</td><td class="p-3">Insurer pays $450, you pay $550</td></tr>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">$3,000</td><td class="p-3">Insurer pays $2,030, you pay $970</td><td class="p-3">Insurer pays $2,200, you pay $800</td><td class="p-3">Insurer pays $2,250, you pay $750</td></tr>
+<tr class="border-t border-rule"><td class="p-3 font-semibold">$6,000</td><td class="p-3">Insurer pays $4,130, you pay $1,870</td><td class="p-3">Insurer pays $4,600, you pay $1,400</td><td class="p-3">Insurer pays $4,950, you pay $1,050</td></tr>
+</tbody></table></div>
+<p>Read the $500 row first. The $500 deductible plan pays nothing, because the whole bill goes to meet the deductible. The $100 deductible plan returns $280. On the $6,000 row the order flips, and the 90% plan pays $820 more than the 70% plan despite its larger deductible. Somewhere between those sizes the settings cross over. Finding that crossing point for two plans you are choosing between is the most useful calculation here, and the calculator below does it for you.</p>
+<p>Once your annual deductible is met, later claims in the same policy year skip the subtraction. If the $250 deductible was already paid earlier in the year, a second $1,000 covered bill at 80% returns $800. Owners who claim twice in a year often get a better return than the first claim led them to expect.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Annual deductible or per condition deductible</h2>
+<p>Most of the large names use an annual deductible, paid once per policy year. Spot, Healthy Paws, Embrace and MetLife all work that way in the sources checked for this article in December 2026. A smaller group charges the deductible per condition or per incident, so each new problem starts the meter again. Trupanion's version is charged once per condition for the pet's life, which behaves very differently over time. Spot's own guide notes that per incident designs are typically priced higher.</p>
+<p>Two unrelated problems in one year show the annual design at its best. Imagine two separate covered bills of $1,000 each, a $250 deductible and an 80% rate, as a December 2026 example. With an annual deductible, the first claim pays $600 and the second pays $800, for $1,400 back in total. With a per condition deductible, each claim pays $600, for $1,200 back. The annual plan is $200 ahead because you only met the deductible once.</p>
+<p>A chronic condition running for years reverses the result under a lifetime per condition design. Take a condition costing $2,000 a year for three years, as an example, with a $250 deductible at 80%. The annual plan pays $1,400 each year, or $4,200 in total, because the deductible resets. The lifetime per condition plan pays $1,400 in year one and $1,600 in each of the next two years, or $4,600, because the deductible was paid once. Which pattern fits your pet depends on whether you fear several separate problems or one long one, so weigh the premium difference between the designs as well.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Where the annual limit cuts in</h2>
+<p>The limit is the ceiling on what the insurer pays in a policy year, and it applies after the deductible and percentage have done their work. Say a covered bill comes to $8,000, your deductible is $250, your rate is 80%, and your remaining annual limit is $5,000. The formula gives ($8,000 minus $250) times 80%, which is $6,200. The limit trims that to $5,000, and your share rises to $3,000. This is an example with round numbers, and it shows why a generous rate paired with a low limit can disappoint on the largest bills, exactly the bills owners most want covered.</p>
+<p>If you have already claimed this policy year, your remaining deductible and limit are smaller than the figures on the declarations page. A $500 annual deductible with $300 already counted leaves $200 to pay, so a new $1,000 covered bill at 80% returns ($1,000 minus $200) times 80%, which is $640. Keep a running note of what you have claimed. A simple <a class="text-coral font-semibold hover:underline" href="https://www.amazon.com/s?k=pet+medical+records+folder&amp;tag=theharisfin0e-20" rel="nofollow sponsored">pet medical records folder</a>, or a folder on your phone for invoices, does the job.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Choosing your settings: the break even bill</h2>
+<p>Compare a $250 deductible at 70% with a $1,000 deductible at 90%. The first plan is kinder on small bills. The second pays far more on a large one. They pay exactly the same on a covered bill of $3,625, where each returns $2,362.50. Below $3,625 the low deductible plan pays more. Above it, the 90% plan pulls ahead and keeps pulling. That break even bill is the number to hold in your head while you shop, because it turns a vague feeling about settings into a concrete question: how likely is a covered bill above this size in a policy year?</p>
+<p>Premiums belong in the same conversation. NAPHIA reported an average accident and illness premium for 2025 of $836 a year for dogs and $435 a year for cats, so these settings move real money over a pet's life. As a purely hypothetical example, if raising your deductible saved $15 a month, that is $180 a year kept. One claim where the higher deductible costs you an extra $300 wipes out more than a year and a half of that saving. Owners with a healthy emergency fund can usually carry a higher deductible. Owners who would struggle to front $1,000 at short notice are often better served by a lower one, even at a higher premium.</p>
+<p>Set the deductible amount aside in advance if you can. Pet insurance reimburses after you pay the vet, so the cash has to exist before the claim does. Keep that reserve in a labelled savings pot, alongside a <a class="text-coral font-semibold hover:underline" href="https://www.amazon.com/s?k=pet+first+aid+kit&amp;tag=theharisfin0e-20" rel="nofollow sponsored">pet first aid kit</a> at home. If you budget in categories, <a class="text-coral font-semibold hover:underline" href="https://dastideals.42web.io/">Dasti Deals</a> sells budgeting tools, and code WELCOME10 takes 10% off. More cost guides sit in our <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/blog.html">article index</a>, and the <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/">PawWise homepage</a> carries the premium estimator.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Payout calculator: run your own bill</h2>
+<p>Enter a covered bill, the deductible you still owe, your reimbursement rate and whatever annual limit remains. The calculator shows what the insurer pays and what stays with you. Switch the order of operations to see the percentage first version, then set a second deductible and rate to compare two plans on the same bill and find their break even point. Leave the limit at 0 if your plan has no limit or you want to ignore it. Figures are examples, and your policy wording decides the real payout.</p>
+<div class="rounded-2xl bg-cream border border-rule p-6 sm:p-8 my-8">
+<p class="font-display font-black text-[22px] text-ink">Pet insurance payout calculator</p>
+<p class="mt-2 text-[15px] text-stone2">December 2026 example tool. It uses the formula from this article and nothing else.</p>
+<div class="grid gap-4 sm:grid-cols-2 mt-5">
+<label class="block text-sm font-semibold text-ink">Covered vet bill ($)<input id="pc-bill" type="number" min="0" step="10" value="1000" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"/></label>
+<label class="block text-sm font-semibold text-ink">Deductible still to pay ($)<input id="pc-ded" type="number" min="0" step="10" value="250" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"/></label>
+<label class="block text-sm font-semibold text-ink">Reimbursement rate (%)<input id="pc-rate" type="number" min="0" max="100" step="1" value="80" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"/></label>
+<label class="block text-sm font-semibold text-ink">Annual limit remaining ($, 0 = no limit)<input id="pc-limit" type="number" min="0" step="100" value="0" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"/></label>
+<label class="block text-sm font-semibold text-ink sm:col-span-2">Order of operations<select id="pc-order" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"><option value="ded-first" selected>Deductible first, then percentage</option><option value="pct-first">Percentage first, then deductible</option></select></label>
+</div>
+<div class="mt-5 rounded-xl bg-ambersoft border border-rule p-4 text-[15px] text-ink" id="pc-main" aria-live="polite"></div>
+<p class="font-display font-black text-[18px] text-ink mt-7">Compare a second setting</p>
+<div class="grid gap-4 sm:grid-cols-2 mt-3">
+<label class="block text-sm font-semibold text-ink">Second deductible ($)<input id="pc-ded2" type="number" min="0" step="10" value="1000" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"/></label>
+<label class="block text-sm font-semibold text-ink">Second rate (%)<input id="pc-rate2" type="number" min="0" max="100" step="1" value="90" class="mt-1 w-full rounded-xl border border-rule bg-white p-3 text-[15px] text-ink"/></label>
+</div>
+<div class="mt-4 rounded-xl bg-coralsoft border border-rule p-4 text-[15px] text-ink" id="pc-compare" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  function num(id) {
+    var v = parseFloat(document.getElementById(id).value);
+    return isNaN(v) || v < 0 ? 0 : v;
+  }
+  function money(v) {
+    return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function payout(bill, ded, rate, limit, order) {
+    var pay;
+    if (order === 'pct-first') {
+      pay = bill * rate - ded;
+    } else {
+      pay = (bill - ded) * rate;
+    }
+    if (pay < 0) { pay = 0; }
+    if (limit > 0 && pay > limit) { pay = limit; }
+    if (pay > bill) { pay = bill; }
+    return pay;
+  }
+  function update() {
+    var bill = num('pc-bill');
+    var ded = num('pc-ded');
+    var rate = Math.min(num('pc-rate'), 100) / 100;
+    var limit = num('pc-limit');
+    var order = document.getElementById('pc-order').value;
+    var ded2 = num('pc-ded2');
+    var rate2 = Math.min(num('pc-rate2'), 100) / 100;
+    var pay = payout(bill, ded, rate, limit, order);
+    var pay2 = payout(bill, ded2, rate2, limit, order);
+    document.getElementById('pc-main').innerHTML =
+      'On a ' + money(bill) + ' covered bill, the insurer pays <strong>' + money(pay) +
+      '</strong> and you pay <strong>' + money(bill - pay) + '</strong>.';
+    var text = 'The second setting pays <strong>' + money(pay2) + '</strong> on the same bill, leaving you ' +
+      money(bill - pay2) + '. ';
+    if (Math.abs(rate - rate2) < 0.0001) {
+      text += 'Both settings use the same rate, so the lower deductible pays at least as much at every bill size.';
+    } else {
+      var be;
+      if (order === 'pct-first') {
+        be = (ded - ded2) / (rate - rate2);
+      } else {
+        be = (ded * rate - ded2 * rate2) / (rate - rate2);
+      }
+      if (be > 0 && isFinite(be)) {
+        text += 'The two settings pay the same on a covered bill of about <strong>' + money(be) +
+          '</strong>, before any annual limit. Above that bill, the higher rate setting pays more.';
+      } else {
+        text += 'One setting pays at least as much as the other at every bill size, before any annual limit.';
+      }
+    }
+    document.getElementById('pc-compare').innerHTML = text;
+  }
+  ['pc-bill', 'pc-ded', 'pc-rate', 'pc-limit', 'pc-order', 'pc-ded2', 'pc-rate2'].forEach(function (id) {
+    document.getElementById(id).addEventListener('input', update);
+    document.getElementById(id).addEventListener('change', update);
+  });
+  update();
+})();
+</script>
+<p>Try the defaults first. A $1,000 bill at a $250 deductible and 80% returns $600. Switch the order to percentage first and the payout drops to $550. Then set the first setting to $250 at 70% and the second to $1,000 at 90%, and raise the bill slowly. The payouts meet at $3,625, the break even figure from the previous section.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">Checking your own policy before you claim</h2>
+<p>Five details decide which version of the formula applies to you: the deductible amount and whether it is annual or per condition, the rate and whether it applies before or after the deductible, the annual limit and how much remains, the reset date, and how much deductible you have already met. That remaining deductible figure is the one that belongs in the calculator.</p>
+<p>Timing matters too. A problem that began during a waiting period can be refused before the formula runs, as our guide to <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-waiting-periods.html">pet insurance waiting periods</a> explains. When you claim, follow the checklist in <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/blog/how-to-file-pet-insurance-claim.html">how to file a pet insurance claim</a>. If a payout falls short of your arithmetic, our piece on <a class="text-coral font-semibold hover:underline" href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-claim-denied.html">what to do when a claim is denied</a> walks through the appeal. Keep the itemised invoice either way, with a <a class="text-coral font-semibold hover:underline" href="https://www.amazon.com/s?k=pet+emergency+kit&amp;tag=theharisfin0e-20" rel="nofollow sponsored">pet emergency kit</a> and a tidy claims folder ready for the worst days.</p>
+
+<h2 class="text-2xl md:text-3xl font-bold text-on-surface mt-10 mb-4">The honest limits of this guide</h2>
+<p>Rates vary by state, age, health, carrier and record, and so do deductible menus and limits. The options quoted here come from Spot's published options in November 2026 and Healthy Paws' published range, checked in December 2026. The premium averages come from NAPHIA's 2025 figures. Every worked example is arithmetic built on those settings, labelled as an example and dated December 2026. None of it is a quote for your pet, and insurers change their menus. The policy booklet filed in your state governs your claim, so read the declarations page and run your likely bill sizes through the calculator before you choose.</p>
+    </div>
+  </article>
+
+  <section id="faq" class="max-w-3xl mx-auto px-4 sm:px-6 mt-12">
+    <div class="rounded-2xl bg-cream border border-rule p-6 sm:p-8">
+      <h2 class="font-display font-black text-[24px]">Frequently asked questions</h2>
+      <div class="mt-4 space-y-5 text-[15px] leading-relaxed text-stone2">
+        <div><p class="font-semibold text-ink">How is a pet insurance payout calculated?</p><p class="mt-1">On most US plans, the insurer takes the covered bill, subtracts any deductible you still owe, multiplies the remainder by your reimbursement rate, and caps the result at your remaining annual limit. A $1,000 covered bill with a $250 deductible at 80% pays $600, leaving $400 with you.</p></div>
+<div><p class="font-semibold text-ink">Does the deductible come off before or after the percentage?</p><p class="mt-1">It depends on the insurer. Many plans subtract the deductible first, then apply the rate. Some apply the percentage first and subtract the deductible afterwards, as Lemonade describes in its co-insurance guide. On a $1,000 bill with a $250 deductible at 80%, the difference is $50: $600 one way, $550 the other. Your policy wording states which order applies.</p></div>
+<div><p class="font-semibold text-ink">What deductible and reimbursement options are typical?</p><p class="mt-1">Spot's published options in November 2026 listed annual deductibles of $100, $250, $500, $750 and $1,000 with reimbursement rates of 70%, 80% and 90%. Healthy Paws describes paying 50% to 90% after the deductible. Menus vary by insurer and state, so treat those figures as a December 2026 example of the usual range.</p></div>
+<div><p class="font-semibold text-ink">Is an annual deductible better than a per condition deductible?</p><p class="mt-1">An annual deductible is paid once per policy year, so it tends to win when a pet has several separate problems in one year. A lifetime per condition deductible, such as Trupanion's, is paid once per condition for the pet's life, so it tends to win when one chronic condition runs for years. Per incident designs are typically priced higher, according to Spot's guide.</p></div>
+<div><p class="font-semibold text-ink">Should I pick a high deductible with a 90% rate?</p><p class="mt-1">Run the break even bill first. A $250 deductible at 70% and a $1,000 deductible at 90% pay the same on a $3,625 covered bill. Below that, the low deductible plan pays more. Above it, the 90% plan pays more. Pick the setting that matches the bill sizes you fear and the cash you could front at short notice.</p></div>
+<div><p class="font-semibold text-ink">When does my deductible reset?</p><p class="mt-1">Annual deductibles reset each policy year. Healthy Paws, for example, resets on the enrolment anniversary rather than on January 1. Check your declarations page for your own reset date, since claims either side of that date fall under different deductible years.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-3xl mx-auto px-4 sm:px-6 mt-10">
+    <div class="rounded-2xl bg-ink text-paper p-6 sm:p-8">
+      <p class="kicker text-amber">About the author</p>
+      <p class="mt-2 text-[15px] leading-relaxed text-paper/85">Written by the PawWise Editorial Team, independent researchers who read the policy documents, price the breeds, and test the calculators, so you don't have to.</p>
+      <a href="https://khyberinsurance.github.io/pawwise/#tools" class="mt-3 inline-block text-sm font-bold text-amber hover:text-coral transition-colors">Try the premium estimator &rarr;</a>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 mt-12">
+    <p class="kicker text-coral">Keep reading</p>
+    <h2 class="mt-2 font-display font-black text-[26px]">More from the Journal</h2>
+    <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <a href="https://khyberinsurance.github.io/pawwise/blog/how-to-file-pet-insurance-claim.html" class="block bg-surface-container-low rounded-2xl p-4 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">How to File a Pet Insurance Claim (and Why Claims Get Denied)</p><p class="text-sm text-on-surface-variant">Filing a pet insurance claim takes 10 minutes if your paperwork is ready. Documents checklist, timelines, and denial traps to avoid.</p><p class="text-xs text-stone2 mt-2">November 26, 2026 &middot; 14 min read</p></a>
+<a href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html" class="block bg-surface-container-low rounded-2xl p-4 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">Is Pet Insurance Worth It? The Math for 5 Common Vet Bills</p><p class="text-sm text-on-surface-variant">The same deductible and rate arithmetic, run against five bills owners actually face, so you can judge the premium against the payout.</p><p class="text-xs text-stone2 mt-2">November 26, 2026 &middot; 15 min read</p></a>
+<a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-waiting-periods.html" class="block bg-surface-container-low rounded-2xl p-4 hover:shadow-md transition-shadow"><p class="font-bold text-on-surface mb-1">Pet Insurance Waiting Periods: How Long Before Cover Starts?</p><p class="text-sm text-on-surface-variant">Accident, illness and orthopedic waits run on separate clocks. How long each one lasts and how a vet exam can shorten some of them.</p><p class="text-xs text-stone2 mt-2">December 12, 2026 &middot; 18 min read</p></a>
+    </div>
+  </section>
+</main>
+
+<nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-cream/97 backdrop-blur border-t border-rule" aria-label="Mobile navigation">
+  <div class="grid grid-cols-4">
+    <a href="https://khyberinsurance.github.io/pawwise/" class="tab-active flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+      Home</a>
+    <a href="https://khyberinsurance.github.io/pawwise/blog.html" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 9h16M8 5v14"/></svg>
+      Articles</a>
+    <a href="https://khyberinsurance.github.io/pawwise/#tools" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>
+      Tools</a>
+    <a href="https://khyberinsurance.github.io/pawwise/#compare" class="flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold text-stone2">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7l7-4 7 4"/><path d="M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0zM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0z"/></svg>
+      Compare</a>
+  </div>
+</nav>
+
+<footer class="bg-ink text-paper mt-16 pb-24 md:pb-0">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <div class="grid gap-10 md:grid-cols-3">
+      <div>
+        <p class="font-display font-black text-2xl">PawWise <span class="font-display italic font-semibold text-sm text-paper/70">The Journal</span></p>
+        <p class="mt-3 text-sm leading-relaxed text-paper/75">An independent pet insurance journal. We research real costs, read the fine print, and explain what cover is actually worth, in plain language, with the numbers shown.</p>
+        <p class="mt-4 text-xs tracking-wide text-paper/60">No login, no signup — ever.</p>
+      </div>
+      <div>
+        <p class="kicker text-amber">Sections</p>
+        <ul class="mt-4 space-y-2.5">
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog.html" class="text-sm text-paper/80 hover:text-coral transition-colors">All Articles</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="text-sm text-paper/80 hover:text-coral transition-colors">Costs by Breed</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog/best-pet-insurance-senior-cats.html" class="text-sm text-paper/80 hover:text-coral transition-colors">Senior Pets</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/blog/how-to-file-pet-insurance-claim.html" class="text-sm text-paper/80 hover:text-coral transition-colors">Claims &amp; Coverage</a></li>
+          <li><a href="https://khyberinsurance.github.io/pawwise/#tools" class="text-sm text-paper/80 hover:text-coral transition-colors">Calculators &amp; Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="kicker text-amber">Most read</p>
+        <ul class="mt-4 space-y-2.5"><li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-by-breed-2026.html" class="text-sm text-stone2 hover:text-coral transition-colors">Pet Insurance Cost by Breed in 2026: 25 Breeds Compared</a></li><li><a href="https://khyberinsurance.github.io/pawwise/blog/is-pet-insurance-worth-it.html" class="text-sm text-stone2 hover:text-coral transition-colors">Is Pet Insurance Worth It? The Math for 5 Common Vet Bills</a></li><li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-cost-senior-dog.html" class="text-sm text-stone2 hover:text-coral transition-colors">How Much Does Pet Insurance Cost for a Senior Dog?</a></li><li><a href="https://khyberinsurance.github.io/pawwise/blog/pet-insurance-claim-denied.html" class="text-sm text-stone2 hover:text-coral transition-colors">What to Do When Your Pet Insurance Claim Is Denied</a></li></ul>
+      </div>
+    </div>
+    <div class="thin-rule mt-10 pt-6 border-paper/20">
+      <p class="text-xs leading-relaxed text-paper/60">Affiliate disclosure: PawWise may earn a commission when you buy through links on this site, at no extra cost to you. It never affects what we recommend. Prices shown are examples from November 2026, not live quotes. Always check the insurer's current price before enrolling.</p>
+      <p class="mt-3 text-xs text-paper/60">&copy; 2026 PawWise. All rights reserved. &middot; Independent pet insurance journalism.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Sticky masthead shadow + today's date line
+  (function () {
+    var head = document.getElementById('masthead');
+    function onScroll() { head.classList.toggle('masthead-shadow', window.scrollY > 8); }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+    var el = document.getElementById('today-line');
+    if (el) {
+      try {
+        el.textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+      } catch (e) {}
+    }
+    // Fade-in on scroll
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (n) { io.observe(n); });
+  })();
+</script>
+</body>
+</html>
